@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Câu hỏi này đã được hỏi RẤT NHIỀU lần...[/b]
-[h1]Nó có chạy được Doom không?[/h1]
-[h2]Có. Chạy được thật*.[/h2]
+[b]Nó có chạy được Doom không?[/b]
+[b]Có. Chạy được thật*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Trước hết, đây là một thử nghiệm lập trình.[/b]

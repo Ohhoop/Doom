@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]La question a été posée MAINTES fois...[/b]
-[h1]Est-ce que ça fait tourner Doom ?[/h1]
-[h2]Oui. Oui, ça le fait*.[/h2]
+[b]Est-ce que ça fait tourner Doom ?[/b]
+[b]Oui. Oui, ça le fait*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Une expérience de programmation, avant tout.[/b]

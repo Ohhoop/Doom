@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]La pregunta se ha hecho MUCHAS veces...[/b]
-[h1]¿Puede ejecutar Doom?[/h1]
-[h2]Sí. Sí que puede*.[/h2]
+[b]¿Puede ejecutar Doom?[/b]
+[b]Sí. Sí que puede*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Un experimento de programación, ante todo.[/b]

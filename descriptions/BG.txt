@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Този въпрос беше задаван МНОГО пъти...[/b]
-[h1]А ще тръгне ли Doom на него?[/h1]
-[h2]Да. Да, ще тръгне*.[/h2]
+[b]А ще тръгне ли Doom на него?[/b]
+[b]Да. Да, ще тръгне*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Преди всичко това е експеримент в програмирането.[/b]

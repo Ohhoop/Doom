@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Spørgsmålet er blevet stillet MANGE gange...[/b]
-[h1]Kan den køre Doom?[/h1]
-[h2]Ja. Ja, det kan den*.[/h2]
+[b]Kan den køre Doom?[/b]
+[b]Ja. Ja, det kan den*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Først og fremmest et programmeringseksperiment.[/b]

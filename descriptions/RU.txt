@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Этот вопрос задавали ОЧЕНЬ много раз...[/b]
-[h1]А Doom на нём запустится?[/h1]
-[h2]Да. Да, запустится*.[/h2]
+[b]А Doom на нём запустится?[/b]
+[b]Да. Да, запустится*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Прежде всего, это эксперимент в программировании.[/b]

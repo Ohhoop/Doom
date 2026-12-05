@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]这个问题被问过无数次……[/b]
-[h1]它能跑 Doom 吗？[/h1]
-[h2]能。真的能*。[/h2]
+[b]它能跑 Doom 吗？[/b]
+[b]能。真的能*。[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]首先，这是一次编程实验。[/b]

@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]A pergunta foi feita MUITAS vezes...[/b]
-[h1]Roda Doom?[/h1]
-[h2]Sim. Roda sim*.[/h2]
+[b]Roda Doom?[/b]
+[b]Sim. Roda sim*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Um experimento de programação, antes de tudo.[/b]

@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]La domanda è stata fatta TANTE volte...[/b]
-[h1]Può far girare Doom?[/h1]
-[h2]Sì. Sì, può*.[/h2]
+[b]Può far girare Doom?[/b]
+[b]Sì. Sì, può*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Un esperimento di programmazione, prima di tutto.[/b]

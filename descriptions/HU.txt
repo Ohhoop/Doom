@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Ezt a kérdést SOKSZOR feltették már...[/b]
-[h1]Elfut rajta a Doom?[/h1]
-[h2]Igen. Igen, elfut*.[/h2]
+[b]Elfut rajta a Doom?[/b]
+[b]Igen. Igen, elfut*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Mindenekelőtt egy programozási kísérlet.[/b]

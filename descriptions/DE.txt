@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Die Frage wurde SO OFT gestellt...[/b]
-[h1]Läuft Doom darauf?[/h1]
-[h2]Ja. Ja, tut es*.[/h2]
+[b]Läuft Doom darauf?[/b]
+[b]Ja. Ja, tut es*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Vor allem ein Programmierexperiment.[/b]

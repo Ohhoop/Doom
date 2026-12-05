@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]คำถามนี้ถูกถามมานับครั้งไม่ถ้วน...[/b]
-[h1]มันเล่น Doom ได้ไหม?[/h1]
-[h2]ได้ ได้จริง ๆ*[/h2]
+[b]มันเล่น Doom ได้ไหม?[/b]
+[b]ได้ ได้จริง ๆ*[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]ก่อนอื่นเลย นี่คือการทดลองด้านการเขียนโปรแกรม[/b]

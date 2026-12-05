@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Pertanyaan ini sudah ditanyakan BERKALI-KALI...[/b]
-[h1]Bisa menjalankan Doom?[/h1]
-[h2]Bisa. Ya, bisa*.[/h2]
+[b]Bisa menjalankan Doom?[/b]
+[b]Bisa. Ya, bisa*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Pertama-tama, sebuah eksperimen pemrograman.[/b]

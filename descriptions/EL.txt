@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Η ερώτηση έγινε ΠΑΜΠΟΛΛΕΣ φορές...[/b]
-[h1]Τρέχει Doom;[/h1]
-[h2]Ναι. Ναι, τρέχει*.[/h2]
+[b]Τρέχει Doom;[/b]
+[b]Ναι. Ναι, τρέχει*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Πάνω απ' όλα, ένα προγραμματιστικό πείραμα.[/b]

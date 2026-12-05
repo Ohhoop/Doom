@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Întrebarea a fost pusă de FOARTE multe ori...[/b]
-[h1]Poate rula Doom?[/h1]
-[h2]Da. Da, poate*.[/h2]
+[b]Poate rula Doom?[/b]
+[b]Da. Da, poate*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Un experiment de programare, înainte de toate.[/b]

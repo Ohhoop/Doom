@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]To pytanie padało WIELE razy...[/b]
-[h1]Czy uciągnie Dooma?[/h1]
-[h2]Tak. Tak, uciągnie*.[/h2]
+[b]Czy uciągnie Dooma?[/b]
+[b]Tak. Tak, uciągnie*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Przede wszystkim eksperyment programistyczny.[/b]

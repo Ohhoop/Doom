@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]The question was asked MANY times...[/b]
-[h1]Can it run Doom?[/h1]
-[h2]Yes. Yes it can*.[/h2]
+[b]Can it run Doom?[/b]
+[b]Yes. Yes it can*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]A programming experiment, first and foremost.[/b]

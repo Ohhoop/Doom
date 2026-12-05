@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]수없이 받아 온 질문...[/b]
-[h1]Doom 돌아가나요?[/h1]
-[h2]네. 정말 돌아갑니다*.[/h2]
+[b]Doom 돌아가나요?[/b]
+[b]네. 정말 돌아갑니다*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]무엇보다 먼저, 프로그래밍 실험입니다.[/b]

@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]Bu soru DEFALARCA soruldu...[/b]
-[h1]Doom çalıştırır mı?[/h1]
-[h2]Evet. Evet, çalıştırır*.[/h2]
+[b]Doom çalıştırır mı?[/b]
+[b]Evet. Evet, çalıştırır*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Her şeyden önce bir programlama deneyi.[/b]

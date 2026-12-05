@@ -1,8 +1,8 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
 [b]A pergunta foi feita MUITAS vezes...[/b]
-[h1]Consegue correr Doom?[/h1]
-[h2]Sim. Sim, consegue*.[/h2]
+[b]Consegue correr Doom?[/b]
+[b]Sim. Sim, consegue*.[/b]
 
 [img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
 [b]Uma experiência de programação, antes de mais.[/b]
