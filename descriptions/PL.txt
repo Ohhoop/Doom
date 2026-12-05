@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-To pytanie padało WIELE razy...
+[h3]To pytanie padało WIELE razy...[/h3]
 [h1]Czy uciągnie Dooma?[/h1]
 [h2]Tak. Tak, uciągnie*.[/h2]
 

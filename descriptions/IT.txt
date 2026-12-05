@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-La domanda è stata fatta TANTE volte...
+[h3]La domanda è stata fatta TANTE volte...[/h3]
 [h1]Può far girare Doom?[/h1]
 [h2]Sì. Sì, può*.[/h2]
 

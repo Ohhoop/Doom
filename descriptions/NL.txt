@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-De vraag is HEEL VAAK gesteld...
+[h3]De vraag is HEEL VAAK gesteld...[/h3]
 [h1]Kan het Doom draaien?[/h1]
 [h2]Ja. Ja, dat kan*.[/h2]
 

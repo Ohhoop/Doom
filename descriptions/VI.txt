@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-Câu hỏi này đã được hỏi RẤT NHIỀU lần...
+[h3]Câu hỏi này đã được hỏi RẤT NHIỀU lần...[/h3]
 [h1]Nó có chạy được Doom không?[/h1]
 [h2]Có. Chạy được thật*.[/h2]
 

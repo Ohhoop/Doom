@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-La pregunta se hizo MUCHAS veces...
+[h3]La pregunta se hizo MUCHAS veces...[/h3]
 [h1]¿Puede correr Doom?[/h1]
 [h2]Sí. Claro que puede*.[/h2]
 

@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-La question a été posée MAINTES fois...
+[h3]La question a été posée MAINTES fois...[/h3]
 [h1]Est-ce que ça fait tourner Doom ?[/h1]
 [h2]Oui. Oui, ça le fait*.[/h2]
 
