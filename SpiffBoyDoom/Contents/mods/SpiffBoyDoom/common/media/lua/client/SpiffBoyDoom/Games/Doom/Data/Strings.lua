@@ -286,3 +286,24 @@ Strings.CC_SPIDER = "THE SPIDER MASTERMIND"
 Strings.CC_CYBER = "THE CYBERDEMON"
 Strings.CC_HERO = "OUR HERO"
 
+--- The texts the cartridge shows, each read from the translations of the cartridge under its own name.
+Strings.SHOWN = {
+    "E1TEXT", "E2TEXT", "E3TEXT", "E4TEXT", "ENDGAME", "GGSAVED", "GOTARMBONUS", "GOTARMOR", "GOTBACKPACK", "GOTBERSERK", "GOTBFG9000",
+    "GOTBLUECARD", "GOTBLUESKUL", "GOTCELL", "GOTCELLBOX", "GOTCHAINGUN", "GOTCHAINSAW", "GOTCLIP", "GOTCLIPBOX", "GOTHTHBONUS",
+    "GOTINVIS", "GOTINVUL", "GOTLAUNCHER", "GOTMAP", "GOTMEDIKIT", "GOTMEDINEED", "GOTMEGA", "GOTPLASMA", "GOTREDCARD", "GOTREDSKULL",
+    "GOTROCKBOX", "GOTROCKET", "GOTSHELLBOX", "GOTSHELLS", "GOTSHOTGUN", "GOTSHOTGUN2", "GOTSTIM", "GOTSUIT", "GOTSUPER", "GOTVISOR",
+    "GOTYELWCARD", "GOTYELWSKUL", "HUSTR_E1M1", "HUSTR_E1M2", "HUSTR_E1M3", "HUSTR_E1M4", "HUSTR_E1M5", "HUSTR_E1M6", "HUSTR_E1M7",
+    "HUSTR_E1M8", "HUSTR_E1M9", "HUSTR_E2M1", "HUSTR_E2M2", "HUSTR_E2M3", "HUSTR_E2M4", "HUSTR_E2M5", "HUSTR_E2M6", "HUSTR_E2M7",
+    "HUSTR_E2M8", "HUSTR_E2M9", "HUSTR_E3M1", "HUSTR_E3M2", "HUSTR_E3M3", "HUSTR_E3M4", "HUSTR_E3M5", "HUSTR_E3M6", "HUSTR_E3M7",
+    "HUSTR_E3M8", "HUSTR_E3M9", "HUSTR_E4M1", "HUSTR_E4M2", "HUSTR_E4M3", "HUSTR_E4M4", "HUSTR_E4M5", "HUSTR_E4M6", "HUSTR_E4M7",
+    "HUSTR_E4M8", "HUSTR_E4M9", "MSGOFF", "MSGON", "NIGHTMARE", "PD_BLUEK", "PD_BLUEO", "PD_REDK", "PD_REDO", "PD_YELLOWK", "PD_YELLOWO",
+    "SAVEDEAD",
+}
+
+--- Replaces every shown text with its translation in the language of the game, a vertical bar of a translation marking a line break.
+function Strings.localize(gameText)
+    for i = 1, #Strings.SHOWN do
+        local key = Strings.SHOWN[i]
+        Strings[key] = string.gsub(gameText(key), "|", "\n")
+    end
+end

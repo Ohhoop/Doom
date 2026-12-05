@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+De vraag is HEEL VAAK gesteld...
+[h1]Kan het Doom draaien?[/h1]
+[h2]Ja. Ja, dat kan*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Een programmeerexperiment, in de eerste plaats.[/b]
+De SpiffBoy is ontworpen voor 2D-games, niet voor 3D-graphics. Deze cartridge begon als een persoonlijke uitdaging: de DOOM-engine naar de console brengen en ontdekken hoe ver hij kon gaan. Het is geen remake: het is de originele engine, regel voor regel overgezet, die zijn wereld tekent binnen de regels van de console.
+Voor iedereen die SpiffBoy-games maakt, laat het zien dat de console verder kan gaan dan het lijkt. Heb je een idee dat te groot lijkt, dan is de [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] er om het te proberen.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]De vier episodes van Freedoom, van het eerste tot het laatste level.[/b]
+Zesendertig levels met hun monsters, wapens, sleutels en geheimen, de muziek van elk level gearrangeerd voor de console, vijf moeilijkheidsgraden, de automap en een opslag om verder te gaan waar je gebleven was.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, op de SpiffBoy-manier. Geen perfecte port.[/b]
+De SpiffBoy heeft vier tinten, een klein scherm en een grens aan wat hij per frame kan tekenen. Doom moet binnen die grenzen leven, en dat ga je merken:
+[list]
+[*]De textures moesten vereenvoudigd worden.
+[*]In de drukste scènes moesten er keuzes gemaakt worden over wat er getoond wordt en hoe.
+[*]De muziek en geluiden van het originele spel zijn opnieuw gecomponeerd voor de geluidchip. Ik heb ook een paar eigen stukken geschreven.
+[/list]
+De levels, de monsters en het ritme zijn er allemaal: het speelt als Doom, met een eigen look.
+
+Probeer het eens, en laat me weten hoe het bij jou draait.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+V: Wat heb ik nodig om te spelen?
+A: Een SpiffBoy. Doom - SpiffBoy Edition is er een cartridge voor.
+
+V: Waar vind ik de cartridge?
+A: Ergens daarbuiten, waar SpiffBoy-cartridges zich graag verstoppen.
+
+V: Is dit de originele Doom?
+A: Het draait de originele DOOM-engine met de episodes van [url=https://freedoom.github.io]Freedoom[/url], een vrije set levels, monsters, graphics en muziek gemaakt door het Freedoom-project.
+
+V: Werkt het in multiplayer?
+A: Het is een game voor één speler, en het werkt prima op multiplayerservers.
+
+V: Kan ik het veilig toevoegen of verwijderen midden in een save?
+A: Ja. Als je het verwijdert, verlies je de cartridge en zijn opslag.
+
+Deel gerust je feedback, bugmeldingen en ideeën in de reacties, ik lees alles.
+
+[i]*Binnen de grenzen van een console gebouwd voor 2D. Zie "What to expect" hierboven.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, uitgebracht onder de GNU GPL v2. Port van de DOOM-broncode © 1993-1996 id Software. Levels, graphics en muziek van [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 de Freedoom-bijdragers, BSD-licentie. Niet verbonden aan of goedgekeurd door id Software, Bethesda of ZeniMax. Gemaakt met de [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Vereist: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Ezt a kérdést SOKSZOR feltették már...
+[h1]Elfut rajta a Doom?[/h1]
+[h2]Igen. Igen, elfut*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Mindenekelőtt egy programozási kísérlet.[/b]
+A SpiffBoyt 2D játékokra tervezték, nem 3D grafikára. Ez a kazetta személyes kihívásként indult: átvinni a DOOM motorját a konzolra, és kideríteni, meddig lehet elmenni vele. Nem remake: ez az eredeti motor, sorról sorra átültetve, és a konzol szabályain belül rajzolja meg a világát.
+Mindenkinek, aki SpiffBoy-játékokat készít, megmutatja, hogy a konzol többre képes, mint amilyennek látszik. Ha van egy ötleted, ami túl nagynak tűnik hozzá, a [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] ott van, hogy kipróbáld.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]A Freedoom négy epizódja, az első pályától az utolsóig.[/b]
+Harminchat pálya a szörnyeivel, fegyvereivel, kulcsaival és titkaival, minden pálya zenéje a konzolra hangszerelve, öt nehézségi szint, automatikus térkép és mentés, hogy ott folytathasd, ahol abbahagytad.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, SpiffBoy módra. Nem tökéletes port.[/b]
+A SpiffBoynak négy árnyalata és kis képernyője van, és képkockánként csak korlátozott mennyiséget tud kirajzolni. A Doomnak ezeken a korlátokon belül kell élnie, és ezt észre is fogod venni:
+[list]
+[*]A textúrákat egyszerűsíteni kellett.
+[*]A legzsúfoltabb jelenetekben döntéseket kellett hozni arról, mi jelenjen meg és hogyan.
+[*]Az eredeti játék zenéit és hangjait újrakomponáltam, hogy működjenek a hangchippel. Néhány saját darabot is írtam.
+[/list]
+A pályák, a szörnyek és a ritmus mind megvannak: úgy játszik, mint a Doom, csak saját külsővel.
+
+Próbáld ki, és írd meg, hogyan fut nálad.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+K: Mi kell a játékhoz?
+V: Egy SpiffBoy. A Doom - SpiffBoy Edition egy kazetta hozzá.
+
+K: Hol találom a kazettát?
+V: Valahol odakint, ahol a SpiffBoy-kazetták szeretnek elbújni.
+
+K: Ez az eredeti Doom?
+V: Az eredeti DOOM motor fut rajta a [url=https://freedoom.github.io]Freedoom[/url] epizódjaival, amely pályák, szörnyek, grafikák és zenék szabad gyűjteménye a Freedoom projekttől.
+
+K: Működik többjátékos módban?
+V: Egyjátékos játék, és többjátékos szervereken is gond nélkül megy.
+
+K: Biztonságosan hozzáadható vagy eltávolítható egy mentés közben?
+V: Igen. Ha eltávolítod, elveszíted a kazettát és a mentését.
+
+Oszd meg nyugodtan a véleményed, a hibajelentéseidet és az ötleteidet a hozzászólásokban, mindent elolvasok.
+
+[i]*Egy 2D-re készült konzol határain belül. Lásd fent a „Mire számíts” részt.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, a GNU GPL v2 alatt kiadva. A DOOM forráskódjának átirata © 1993-1996 id Software. Pályák, grafika és zene a [url=https://freedoom.github.io]Freedoom[/url] projektből © 2001-2024 a Freedoom közreműködői, BSD licenc. Nem áll kapcsolatban az id Software, a Bethesda vagy a ZeniMax céggel, és azok nem támogatják. Készült a [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] segítségével.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Szükséges: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

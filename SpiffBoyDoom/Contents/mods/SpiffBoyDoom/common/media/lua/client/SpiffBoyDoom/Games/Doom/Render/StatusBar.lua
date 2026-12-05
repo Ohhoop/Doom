@@ -386,7 +386,8 @@ function StatusBar.cost(ops)
         elseif op.kind == "text" and op.align then
             local text = op.text
             for c = 1, string.len(text) do
-                if string.byte(text, c) ~= 32 then
+                local b = string.byte(text, c)
+                if b ~= 32 and (b < 128 or b > 191) then
                     count = count + 1
                 end
             end

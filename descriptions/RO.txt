@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Întrebarea a fost pusă de FOARTE multe ori...
+[h1]Poate rula Doom?[/h1]
+[h2]Da. Da, poate*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Un experiment de programare, înainte de toate.[/b]
+SpiffBoy a fost conceput pentru jocuri 2D, nu pentru grafică 3D. Acest cartuș a pornit ca o provocare personală: să aduc motorul DOOM pe consolă și să aflu cât de departe poate merge. Nu e un remake: e motorul original, transpus rând cu rând, care își desenează lumea în limitele regulilor consolei.
+Pentru cei care fac jocuri SpiffBoy, arată că se poate merge cu consola mai departe decât pare. Dacă ai o idee care pare prea mare pentru ea, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] e acolo ca s-o încerci.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Cele patru episoade Freedoom, de la primul nivel la ultimul.[/b]
+Treizeci și șase de niveluri cu monștrii, armele, cheile și secretele lor, muzica fiecărui nivel aranjată pentru consolă, cinci niveluri de dificultate, harta automată și o salvare ca să continui de unde ai rămas.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, în stilul SpiffBoy. Nu e un port perfect.[/b]
+SpiffBoy are patru nuanțe, un ecran mic și o limită a ceea ce poate desena în fiecare cadru. Doom trebuie să încapă în aceste limite și o să observi asta:
+[list]
+[*]Texturile au trebuit simplificate.
+[*]În scenele cele mai aglomerate, au trebuit făcute alegeri despre ce se afișează și cum.
+[*]Muzica și sunetele jocului original au fost recompuse ca să funcționeze cu cipul de sunet. Am scris și câteva piese originale.
+[/list]
+Nivelurile, monștrii și ritmul sunt toate acolo: se joacă la fel ca Doom, cu un aspect propriu.
+
+Încearcă-l și spune-mi cum rulează la tine.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+Î: De ce am nevoie ca să joc?
+R: De un SpiffBoy. Doom - SpiffBoy Edition este un cartuș pentru el.
+
+Î: Unde găsesc cartușul?
+R: Pe undeva, oriunde le place cartușelor SpiffBoy să se ascundă.
+
+Î: Este Doom-ul original?
+R: Rulează motorul original DOOM cu episoadele [url=https://freedoom.github.io]Freedoom[/url], un set liber de niveluri, monștri, grafică și muzică realizat de proiectul Freedoom.
+
+Î: Funcționează în multiplayer?
+R: Este un joc pentru un singur jucător și merge bine pe serverele multiplayer.
+
+Î: Pot să-l adaug sau să-l scot în mijlocul unei salvări?
+R: Da. Dacă îl scoți, vei pierde cartușul și salvarea lui.
+
+Lasă-ți liniștit părerile, rapoartele de bug-uri și ideile în secțiunea de comentarii, citesc tot.
+
+[i]*În limitele unei console construite pentru 2D. Vezi "La ce să te aștepți" mai sus.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, publicat sub GNU GPL v2. Portare a codului sursă DOOM © 1993-1996 id Software. Niveluri, grafică și muzică din [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 contribuitorii Freedoom, licență BSD. Nu este afiliat cu și nici aprobat de id Software, Bethesda sau ZeniMax. Realizat cu [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Necesită: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

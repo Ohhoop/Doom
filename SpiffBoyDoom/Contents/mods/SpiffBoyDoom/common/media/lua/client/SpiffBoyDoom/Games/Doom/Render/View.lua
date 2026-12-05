@@ -43,6 +43,7 @@ local VIEW = {
 local LIGHT = { ceilingShade = 1, floorShade = 2, wallShade = 3, stripeShade = 2, maskedShade = 2, hazardShade = 4, skyShade = 4, fogShade = 2, fogDistance = 640 }
 local HAZARDS = { [4] = true, [5] = true, [7] = true, [11] = true, [16] = true }
 local EDGE = { shade = 1, minHeight = 4, minColumns = 4, minDrop = 16 }
+local MASK = { barGap = 3, barColumns = 4 }
 local ROLE = { seam = 2, liftBand = 16, panelFrom = 0.3, panelTo = 0.7 }
 local CLIP_ANGLE = math.atan(VIEW.centreX / VIEW.projection)
 local TWO_PI = 2 * math.pi
@@ -53,6 +54,10 @@ local KIND_RECT = 1
 local KIND_SPRITE = 2
 local KIND_MASKED = 3
 local KIND_SLOPE = 4
+local KIND_SKY = 5
+local SKY_PIXELS_PER_RADIAN = 360 / math.pi
+local SKY_TEXTURE_ROWS = 128
+local SKY_HORIZON_ROW = 100
 local STRAIGHT_TRIES = 2
 local STEEP_CHUNK = 8
 local FLAT_MIN = 2
@@ -80,13 +85,13 @@ local BOX_KEYS = { "top", "bottom", "left", "right" }
 local W = {
     ceilClip = {}, floorClip = {}, solid = {}, solidDepth = {}, visited = {}, colDx = {}, colDy = {},
     histZ = {}, histTop = {}, histBottom = {}, histCount = {},
-    maskRun = { tops = {}, bottoms = {}, open = false },
+    maskRuns = {},
     pieceN = {}, pieceTop = {}, pieceBottom = {}, pieceKey = {}, ivN = {}, ivTop = {}, ivBottom = {}, ivKey = {},
     bands = {}, bandCount = 0, openBands = {}, nextBands = {}, cornerList = {}, settled = {}, layers = {}, layerRank = {}, keyArea = {},
     rects = {}, rectCount = 0, edges = {}, edgeCount = 0, masked = {}, maskedCount = 0, sprites = {}, spriteCount = 0,
     tasks = {}, rotations = {},
 }
-local frame = { gametic = nil, level = nil, automap = nil, items = {}, count = 0, barOps = nil, hudOps = nil }
+local frame = { gametic = nil, level = nil, automap = nil, items = {}, count = 0, barOps = nil, hudOps = nil, sky = { kind = KIND_SKY } }
 
 Render.seenLines = Render.seenLines or {}
 local seenLevel = nil
@@ -176,13 +181,13 @@ local function columnRange(x1, x2)
     return first, last
 end
 
---- Clips the view angles of the two ends of a span as R_AddLine and R_CheckBBox do; returns the screen x of both ends, or nil when the span is out of view or seen from behind, then whether each end was cut by the edge of the view.
+--- Clips the view angles of the two ends of a span as R_AddLine and R_CheckBBox do; returns the screen x of both ends, or nil when the span is out of view or seen from behind, then whether each end was cut by the edge of the view; nil and true when the span is seen from behind or the view point sits on its line.
 local function clipSpan(x1, y1, x2, y2)
     local angle1 = atan2(y1 - W.vy, x1 - W.vx)
     local angle2 = atan2(y2 - W.vy, x2 - W.vx)
     local span = wrapRadians(angle1 - angle2)
     if span >= PI then
-        return nil
+        return nil, true
     end
     angle1 = wrapRadians(angle1 - W.va)
     angle2 = wrapRadians(angle2 - W.va)
@@ -239,7 +244,7 @@ local function checkBBox(box)
     local coords = CHECKCOORD[boxpos]
     local sx1, sx2 = clipSpan(boxCoord(box, coords[1]), boxCoord(box, coords[2]), boxCoord(box, coords[3]), boxCoord(box, coords[4]))
     if not sx1 then
-        return false
+        return sx2 == true
     end
     local first = floor(sx1 / W.columnWidth)
     local last = math.ceil(sx2 / W.columnWidth)
@@ -649,18 +654,48 @@ local function coverRun(run)
     end
 end
 
---- Turns the open run of a masked middle texture into rectangles, then closes it.
+--- Turns the open run of a masked middle texture into rectangles, a run of at most MASK.barColumns columns into one rectangle over all its rows, then closes it.
 local function flushRun(run)
     if not run.open then
         return
     end
     run.open = false
-    coverRun(run)
+    if run.n > MASK.barColumns then
+        coverRun(run)
+        return
+    end
+    local top, bottom = run.tops[1], run.bottoms[1]
+    for i = 2, run.n do
+        if run.tops[i] < top then
+            top = run.tops[i]
+        end
+        if run.bottoms[i] > bottom then
+            bottom = run.bottoms[i]
+        end
+    end
+    local cw = W.columnWidth
+    addRect(run.first * cw, top, run.n * cw, bottom - top, run.shade, run.depth / run.n)
 end
 
---- Adds one column of a masked middle texture to its run, from its top row to its bottom row excluded, joining the previous column when it follows it.
-local function addMaskedSpan(column, top, bottom, z)
-    local run = W.maskRun
+--- Returns the run of a band of the masked middle textures by its number, made the first time.
+local function maskRunAt(index)
+    local run = W.maskRuns[index]
+    if not run then
+        run = { tops = {}, bottoms = {}, open = false }
+        W.maskRuns[index] = run
+    end
+    return run
+end
+
+--- Turns every open run of the masked middle textures into rectangles, then closes them.
+local function flushMaskRuns()
+    for i = 1, #W.maskRuns do
+        flushRun(W.maskRuns[i])
+    end
+end
+
+--- Adds one column of a band of a masked middle texture to the run of the band, from its top row to its bottom row excluded, joining the previous column when it follows it.
+local function addMaskedSpan(run, column, top, bottom, z)
     if run.open and run.first + run.n ~= column then
         flushRun(run)
     end
@@ -938,13 +973,26 @@ local function paintLayer(rank)
     end
 end
 
---- Orders the layers of the view image by the area of their key, largest first, keys of equal area in the order of KEYS; the first layer is the background rectangle.
+--- Returns true when a layer key goes before another: the sky first whenever it shows, then the larger area.
+local function layerBefore(key, other)
+    local area = W.keyArea
+    if area[KEY_SKY] > 0 then
+        if key == KEY_SKY then
+            return true
+        elseif other == KEY_SKY then
+            return false
+        end
+    end
+    return area[other] < area[key]
+end
+
+--- Orders the layers of the view image by the area of their key, largest first, keys of equal area in the order of KEYS, the sky first whenever it shows since its picture lies under every other layer; the first layer is the background rectangle.
 local function orderLayers()
-    local layers, area = W.layers, W.keyArea
+    local layers = W.layers
     for i = 1, #KEYS do
         local key = KEYS[i]
         local j = i - 1
-        while j >= 1 and area[layers[j]] < area[key] do
+        while j >= 1 and layerBefore(key, layers[j]) do
             layers[j + 1] = layers[j]
             j = j - 1
         end
@@ -1178,6 +1226,46 @@ local function openMasked(depth)
     return item
 end
 
+--- Returns how many texels of a seg one column of the view spans at the given column, from the texture coordinate of its neighbour column.
+local function texelStep(c, wx, wy, ex, ey, s, segLength)
+    local other = c + 1
+    if other > W.columns - 1 then
+        other = c - 1
+    end
+    if other < 0 then
+        return 0
+    end
+    local dx, dy = W.colDx[other], W.colDy[other]
+    local denom = dx * ey - dy * ex
+    if denom == 0 then
+        return 0
+    end
+    local t = (wx * dy - wy * dx) / denom
+    if t < 0 then
+        t = 0
+    elseif t > 1 then
+        t = 1
+    end
+    return math.abs(t - s) * segLength
+end
+
+--- Returns true when a column of a band of a masked middle texture is drawn: always for a rail, and for a bar only one bar out of the smallest power of two that leaves MASK.barGap columns between the bars kept, so a far fence keeps a few bars instead of a column of them all.
+local function keepsBar(band, width, tile, texel, step)
+    if band.rail then
+        return true
+    end
+    local spacing = width / band.runs
+    local every = 1
+    while spacing * every < MASK.barGap * step do
+        every = every * 2
+    end
+    if every == 1 then
+        return true
+    end
+    local index = tile * band.runs + band.run[texel] - 1
+    return index - floor(index / every) * every == 0
+end
+
 --- Draws the visible columns of a seg, as R_StoreWallRange does, into the pieces of the view image, with a vertical edge at each corner of the walls it ends on and a top edge on its pieces when it spans at least EDGE.minColumns columns, the bottom of a piece standing on the floor having no edge since the floor already differs from it, a masked middle texture in runs of its own, and updates the clipping and the history of each column.
 local function storeColumns(seg, first, last, leftX, rightX)
     local level = W.level
@@ -1212,7 +1300,7 @@ local function storeColumns(seg, first, last, leftX, rightX)
     local drawCeiling = front.ceilingheight > W.vz
     local drawFloor = front.floorheight < W.vz
     local masked = nil
-    local maskTop, maskBottom = 0, 0
+    local maskTop = 0
     if back and midTexture then
         local unpegBottom = hasBit(line.flags, P.ML_DONTPEGBOTTOM)
         if unpegBottom then
@@ -1221,13 +1309,11 @@ local function storeColumns(seg, first, last, leftX, rightX)
             maskTop = frontCeiling < backCeiling and frontCeiling or backCeiling
         end
         maskTop = maskTop + side.rowoffset
-        maskBottom = maskTop - midTexture.height
     end
     local vx, vy, vz = W.vx, W.vy, W.vz
     local colDx, colDy = W.colDx, W.colDy
     local wx, wy = a.x - vx, a.y - vy
     local centreY, yProjection = VIEW.centreY, VIEW.yProjection
-    local maskRun = W.maskRun
     local edged = last - first + 1 >= EDGE.minColumns
     local rowStep = W.rowStep
     local solid, ceilClip, floorClip = W.solid, W.ceilClip, W.floorClip
@@ -1235,7 +1321,7 @@ local function storeColumns(seg, first, last, leftX, rightX)
     for c = first, last do
         if solid[c] then
             W.maskTarget = masked
-            flushRun(maskRun)
+            flushMaskRuns()
             W.maskTarget = nil
         else
             local dx = colDx[c]
@@ -1306,21 +1392,32 @@ local function storeColumns(seg, first, last, leftX, rightX)
                         end
                     end
                     if midTexture then
-                        local yMaskTop = floor((centreY - (maskTop - vz) * yScale) / rowStep + 0.5) * rowStep
-                        local yMaskBottom = floor((centreY - (maskBottom - vz) * yScale) / rowStep + 0.5) * rowStep
-                        local visibleTop = yMaskTop > newTop and yMaskTop or newTop
-                        local visibleBottom = yMaskBottom < newBottom and yMaskBottom or newBottom
-                        local base = textureShade(midTexture, u)
-                        if visibleBottom > visibleTop and base > 0 then
-                            if not masked then
-                                masked = openMasked(z)
+                        local width = midTexture.width
+                        local tile = floor(floor(u) / width)
+                        local texel = floor(u) - tile * width
+                        local step = texelStep(c, wx, wy, ex, ey, s, segLength)
+                        local bands = midTexture.bands
+                        for b = 1, #bands do
+                            local band = bands[b]
+                            local run = maskRunAt(b)
+                            local spanTop = floor((centreY - (maskTop - band.top - vz) * yScale) / rowStep + 0.5) * rowStep
+                            local spanBottom = floor((centreY - (maskTop - band.bottom - vz) * yScale) / rowStep + 0.5) * rowStep
+                            if spanTop < newTop then
+                                spanTop = newTop
                             end
-                            W.maskTarget = masked
-                            addMaskedSpan(c, visibleTop, visibleBottom, z)
-                            W.maskTarget = nil
-                        else
-                            W.maskTarget = masked
-                            flushRun(maskRun)
+                            if spanBottom > newBottom then
+                                spanBottom = newBottom
+                            end
+                            if band.opaque[texel] and spanBottom > spanTop and keepsBar(band, width, tile, texel, step) then
+                                if not masked then
+                                    masked = openMasked(z)
+                                end
+                                W.maskTarget = masked
+                                addMaskedSpan(run, c, spanTop, spanBottom, z)
+                            else
+                                W.maskTarget = masked
+                                flushRun(run)
+                            end
                             W.maskTarget = nil
                         end
                     end
@@ -1351,7 +1448,7 @@ local function storeColumns(seg, first, last, leftX, rightX)
         end
     end
     W.maskTarget = masked
-    flushRun(maskRun)
+    flushMaskRuns()
     W.maskTarget = nil
 end
 
@@ -1642,7 +1739,9 @@ local function buildWalls(level)
         W.histTop[c] = W.histTop[c] or {}
         W.histBottom[c] = W.histBottom[c] or {}
     end
-    W.maskRun.open = false
+    for i = 1, #W.maskRuns do
+        W.maskRuns[i].open = false
+    end
     for key in pairs(W.visited) do
         W.visited[key] = nil
     end
@@ -1714,7 +1813,18 @@ local function pushItem(item)
     frame.items[frame.count] = item
 end
 
---- Builds the items of the 3D view and the weapon for the current gametic within the given budget of calls.
+--- Places the sky picture of the episode for the view angle, sliding sideways as the view turns, a view width for a quarter turn, its row 100 of 128 on the horizon, as the sky of DOOM does; the picture holds the sky twice side by side so one placing always covers the view; returns the calls it costs.
+local function placeSky(doom)
+    local item = frame.sky
+    local variant = Pictures.single("SKY" .. doom.gameepisode)
+    local period = variant.w / 2
+    item.variant = variant
+    item.y = floor(VIEW.centreY - SKY_HORIZON_ROW * variant.h / SKY_TEXTURE_ROWS + 0.5)
+    item.x = floor(W.va * SKY_PIXELS_PER_RADIAN) % period - period
+    return Pictures.partCost(variant, item.x, item.y, 0, 0, VIEW.width, VIEW.height)
+end
+
+--- Builds the items of the 3D view and the weapon for the current gametic within the given budget of calls: the sky, the walls and the masked middle textures at the finest level of detail they fit, then the sprites.
 local function buildView(doom, budget)
     local level = doom.level
     local player = doom.player
@@ -1734,6 +1844,7 @@ local function buildView(doom, budget)
     local available = budget - 1 - pspriteCalls
     local widths = VIEW.levels
     local walls = 0
+    local sky = 0
     local index = doom.viewLevel or 1
     local hold = doom.viewHold or 0
     while true do
@@ -1761,6 +1872,11 @@ local function buildView(doom, budget)
         Render.viewStats.reserve = reserve
         Render.viewStats.available = available
         Render.viewStats.startLevel = doom.viewLevel or 1
+        sky = 0
+        if W.keyArea[KEY_SKY] > 0 then
+            sky = placeSky(doom)
+        end
+        walls = walls + sky
         if walls + reserve <= available or index == #widths then
             local start = doom.viewLevel or 1
             local fails = doom.viewFails or 0
@@ -1783,7 +1899,7 @@ local function buildView(doom, budget)
                 hold = VIEW.widthHoldFrames * 2 ^ fails
             end
             local choice = Render.viewChoice
-            choice.level, choice.hold, choice.fails, choice.tried, choice.gametic = nextIndex, hold, fails, tried, doom.gametic
+            choice.level, choice.hold, choice.fails, choice.tried, choice.gametic, choice.map = nextIndex, hold, fails, tried, doom.gametic, doom.level
             break
         end
         index = index + 1
@@ -1791,6 +1907,10 @@ local function buildView(doom, budget)
     frame.background.shade = PAINT_SHADE[W.layers[1]]
     local spent = 0
     local cut = 0
+    if sky > 0 then
+        pushItem(frame.sky)
+        spent = sky
+    end
     for i = 1, W.rectCount do
         if spent < available then
             pushItem(W.rects[i])
@@ -1819,11 +1939,12 @@ local function buildView(doom, budget)
     Sort.sort(world, nearerFirst)
     local kept = {}
     for i = 1, #world do
-        if world[i].kind == KIND_MASKED then
-            local cost = itemCost(world[i])
+        local item = world[i]
+        if item.kind == KIND_MASKED then
+            local cost = itemCost(item)
             if spent + cost <= available then
                 spent = spent + cost
-                kept[#kept + 1] = world[i]
+                kept[#kept + 1] = item
             else
                 cut = cut + cost
             end
@@ -1882,11 +2003,18 @@ local function drawShape(screen, item)
     end
 end
 
+--- Draws the sky picture of a sky item across the view; returns the calls spent.
+local function drawSky(screen, item)
+    return Pictures.drawPart(screen, item.variant, item.x, item.y, 0, 0, 0, VIEW.width, VIEW.height)
+end
+
 --- Draws one item of the frame; returns the calls spent.
 local function drawItem(screen, item)
     if item.kind == KIND_RECT or item.kind == KIND_SLOPE then
         drawShape(screen, item)
         return 1
+    elseif item.kind == KIND_SKY then
+        return drawSky(screen, item)
     elseif item.kind == KIND_MASKED then
         local parts = item.rects
         for i = 1, item.rectCount do
@@ -1914,7 +2042,7 @@ local function replayView(screen)
 end
 
 --- Rebuilds the cached frame when a new gametic ran, the level changed or the automap was switched.
-local function refreshFrame(doom)
+local function refreshFrame(screen, doom)
     local automap = doom.automapactive and true or false
     if frame.gametic == doom.gametic and frame.level == doom.level and frame.automap == automap then
         return
@@ -1928,7 +2056,7 @@ local function refreshFrame(doom)
     frame.automap = automap
     StatusBar.beginOps()
     frame.barOps = StatusBar.build(doom)
-    frame.hudOps = Hud.build(doom)
+    frame.hudOps = Hud.build(screen, doom)
     local overlay = StatusBar.cost(frame.barOps) + StatusBar.cost(frame.hudOps)
     frame.viewBudget = VIEW.frameBudget - overlay
     if automap then
@@ -1940,7 +2068,7 @@ end
 
 --- Draws the level for the player: the 3D view or the automap, the weapon, the status bar and the message line.
 function Render.drawLevel(screen, doom)
-    refreshFrame(doom)
+    refreshFrame(screen, doom)
     if frame.automap then
         Automap.draw(screen, doom, frame.viewBudget)
     else

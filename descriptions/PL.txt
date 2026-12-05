@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+To pytanie padało WIELE razy...
+[h1]Czy uciągnie Dooma?[/h1]
+[h2]Tak. Tak, uciągnie*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Przede wszystkim eksperyment programistyczny.[/b]
+SpiffBoy powstał z myślą o grach 2D, a nie o grafice 3D. Ten kartridż zaczął się jako osobiste wyzwanie: przenieść silnik DOOM na konsolę i sprawdzić, jak daleko da się zajść. To nie remake: to oryginalny silnik, przeniesiony linijka po linijce, który rysuje swój świat zgodnie z zasadami konsoli.
+Wszystkim, którzy tworzą gry na SpiffBoya, pokazuje, że konsola potrafi więcej, niż się wydaje. Jeśli masz pomysł, który wydaje się dla niej za duży, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] czeka, żeby go wypróbować.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Cztery epizody Freedoom, od pierwszego poziomu do ostatniego.[/b]
+Trzydzieści sześć poziomów z potworami, bronią, kluczami i sekretami, muzyka każdego poziomu zaaranżowana na konsolę, pięć poziomów trudności, automapa i zapis, żeby wrócić tam, gdzie skończyłeś.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom po SpiffBoyowemu. Nie jest to idealny port.[/b]
+SpiffBoy ma cztery odcienie, mały ekran i limit tego, co może narysować w każdej klatce. Doom musi zmieścić się w tych granicach i zauważysz to:
+[list]
+[*]Tekstury trzeba było uprościć.
+[*]W najbardziej zatłoczonych scenach trzeba było zdecydować, co wyświetlić i jak.
+[*]Muzykę i dźwięki z oryginalnej gry skomponowano na nowo pod układ dźwiękowy. Napisałem też kilka własnych utworów.
+[/list]
+Poziomy, potwory i tempo są na miejscu: gra się jak w Dooma, tylko z własnym wyglądem.
+
+Wypróbuj go i daj znać, jak u ciebie działa.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+P: Czego potrzebuję, żeby grać?
+O: SpiffBoya. Doom - SpiffBoy Edition to kartridż do niego.
+
+P: Gdzie znajdę kartridż?
+O: Gdzieś tam, wszędzie tam, gdzie lubią się chować kartridże SpiffBoya.
+
+P: Czy to oryginalny Doom?
+O: Działa na oryginalnym silniku DOOM z epizodami [url=https://freedoom.github.io]Freedoom[/url], darmowym zestawem poziomów, potworów, grafik i muzyki stworzonym przez projekt Freedoom.
+
+P: Czy działa w trybie wieloosobowym?
+O: To gra dla jednego gracza, która bez problemu działa na serwerach wieloosobowych.
+
+P: Czy można go bezpiecznie dodać lub usunąć w trakcie zapisu?
+O: Tak. Jeśli go usuniesz, stracisz kartridż i jego zapis.
+
+Śmiało dzielcie się opiniami, zgłoszeniami błędów i pomysłami w komentarzach, czytam wszystko.
+
+[i]*W granicach konsoli stworzonej do 2D. Zobacz „Czego się spodziewać” powyżej.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, wydany na licencji GNU GPL v2. Port kodu źródłowego DOOM © 1993-1996 id Software. Poziomy, grafika i muzyka z [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 twórcy Freedoom, licencja BSD. Projekt niezwiązany z id Software, Bethesda ani ZeniMax i przez nie niepopierany. Stworzony za pomocą [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Wymaga: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

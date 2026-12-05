@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+何度も、何度も聞かれた質問……
+[h1]Doom は動くのか？[/h1]
+[h2]動く。そう、動くんです*。[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]何よりもまず、プログラミングの実験です。[/b]
+SpiffBoy は 2D ゲームのために設計された機械で、3D グラフィックス向けではありません。このカートリッジは個人的な挑戦から始まりました。DOOM エンジンをこのゲーム機に持ち込み、どこまで行けるのかを確かめること。これはリメイクではありません。オリジナルのエンジンを一行ずつ移植し、ゲーム機のルールの範囲内でその世界を描いています。
+SpiffBoy のゲームを作る人にとっては、このゲーム機が見た目以上のことをできるという証明になります。このゲーム機には大きすぎると思えるアイデアがあるなら、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] で試してみてください。
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Freedoom の全4エピソードを、最初のレベルから最後のレベルまで。[/b]
+モンスター、武器、キー、シークレットを備えた36のレベル、ゲーム機向けにアレンジした全レベルの音楽、5段階の難易度、オートマップ、そして中断したところから再開できるセーブ。
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]SpiffBoy 流の Doom。完璧な移植ではありません。[/b]
+SpiffBoy は 4 階調で画面が小さく、1 フレームごとに描けるものにも上限があります。Doom はその制約の中で動く必要があり、遊んでみると次のような点に気づくはずです。
+[list]
+[*]テクスチャは簡略化する必要がありました。
+[*]もっとも激しい場面では、何をどう表示するかを取捨選択する必要がありました。
+[*]原作の音楽と効果音は、サウンドチップで鳴らせるように作り直しました。オリジナル曲もいくつか書き下ろしています。
+[/list]
+レベルも、モンスターも、リズムもすべてそろっています。遊び心地は Doom そのもの、見た目は独自のものです。
+
+ぜひ遊んでみて、どんな動きだったか教えてください。
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+Q：遊ぶには何が必要？
+A：SpiffBoy です。Doom - SpiffBoy Edition はそのカートリッジです。
+
+Q：カートリッジはどこで見つかる？
+A：外の世界のどこか、SpiffBoy のカートリッジが隠れていそうな場所に。
+
+Q：これはオリジナルの Doom？
+A：オリジナルの DOOM エンジンで、[url=https://freedoom.github.io]Freedoom[/url] のエピソードを動かしています。Freedoom は、Freedoom プロジェクトが制作した無料のレベル、モンスター、アート、音楽のセットです。
+
+Q：マルチプレイで動く？
+A：1人用のゲームで、マルチプレイのサーバーでも問題なく遊べます。
+
+Q：セーブの途中で追加・削除しても大丈夫？
+A：はい。削除した場合、カートリッジとそのセーブは失われます。
+
+感想、バグ報告、アイデアはコメント欄にお気軽にどうぞ。すべて読んでいます。
+
+[i]*2D 向けに作られたゲーム機の限界の範囲内で。上の「What to expect（どんな感じか）」を参照してください。[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop、GNU GPL v2 で公開。DOOM ソースコードの移植 © 1993-1996 id Software。レベル、アート、音楽は [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 Freedoom コントリビューター、BSD ライセンス。id Software、Bethesda、ZeniMax とは無関係であり、承認を受けたものではありません。[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] で制作。
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+必須：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

@@ -234,7 +234,7 @@ local function levelStartOf(game)
     return start
 end
 
---- Loads the current map of the game, spawns its things and the player, clears the message line and starts its music, as G_DoLoadLevel and HU_Start.
+--- Loads the current map of the game, spawns its things and the player, clears the message line, starts the view again at its finest level of detail and starts its music, as G_DoLoadLevel and HU_Start.
 function P.G_DoLoadLevel()
     local game = P.game
     game.levelstarttic = game.gametic
@@ -250,6 +250,7 @@ function P.G_DoLoadLevel()
     game.gameaction = false
     game.automapactive = false
     game.hud = nil
+    game.viewLevel, game.viewHold, game.viewFails, game.viewTried = nil, nil, nil, nil
     game.player.message = nil
     Input.clear(game)
     game.levelStart = levelStartOf(game)

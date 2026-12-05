@@ -45,7 +45,7 @@ function Finale.ticker(doom)
     finale.count = finale.count + 1
     if finale.stage == 0 then
         local text = SpiffBoyDoom.Doom.Strings[finale.text]
-        if finale.count > string.len(text) * TEXTSPEED + TEXTWAIT then
+        if finale.count > Common.length(text) * TEXTSPEED + TEXTWAIT then
             finale.count = 0
             finale.stage = 1
             if EPISODES[finale.episode].bunny then
@@ -82,7 +82,7 @@ local function drawText(screen, finale)
     if count <= 0 then
         return
     end
-    local typed = string.upper(string.sub(text, 1, count))
+    local typed = Common.prefix(text, count)
     local lines = Common.wrapLines(screen, typed, Common.SCREEN_W - 2 * MARGIN)
     local first = 1
     if #lines > MAX_LINES then

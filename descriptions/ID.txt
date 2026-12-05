@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Pertanyaan ini sudah ditanyakan BERKALI-KALI...
+[h1]Bisa menjalankan Doom?[/h1]
+[h2]Bisa. Ya, bisa*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Pertama-tama, sebuah eksperimen pemrograman.[/b]
+SpiffBoy dirancang untuk game 2D, bukan untuk grafis 3D. Cartridge ini berawal dari tantangan pribadi: membawa mesin DOOM ke konsol ini dan mencari tahu seberapa jauh ia bisa melangkah. Ini bukan remake: ini mesin aslinya, dipindahkan baris demi baris, menggambar dunianya di dalam aturan konsol.
+Bagi siapa pun yang membuat game SpiffBoy, ini menunjukkan bahwa konsol ini bisa melangkah lebih jauh dari kelihatannya. Kalau kau punya ide yang terasa terlalu besar untuknya, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] siap untuk mencobanya.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Empat episode Freedoom, dari level pertama sampai terakhir.[/b]
+Tiga puluh enam level lengkap dengan monster, senjata, kunci, dan rahasianya, musik setiap level yang diaransemen untuk konsol, lima tingkat kesulitan, peta otomatis, dan simpanan untuk melanjutkan dari tempat kau berhenti.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, ala SpiffBoy. Bukan port yang sempurna.[/b]
+SpiffBoy punya empat gradasi, layar kecil, dan batas atas apa yang bisa ia gambar di setiap frame. Doom harus hidup di dalam batas-batas itu, dan kau akan menyadarinya:
+[list]
+[*]Teksturnya harus disederhanakan.
+[*]Di adegan paling ramai, harus ada pilihan tentang apa yang ditampilkan dan bagaimana.
+[*]Musik dan suara game aslinya disusun ulang agar cocok dengan chip suaranya. Aku juga menulis beberapa lagu orisinal.
+[/list]
+Level, monster, dan ritmenya ada semua: dimainkan seperti Doom, dengan tampilan khasnya sendiri.
+
+Cobalah, dan beri tahu aku bagaimana jalannya di tempatmu.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+T: Apa yang kubutuhkan untuk bermain?
+J: Sebuah SpiffBoy. Doom - SpiffBoy Edition adalah cartridge untuknya.
+
+T: Di mana aku bisa menemukan cartridge-nya?
+J: Di luar sana, di mana pun cartridge SpiffBoy suka bersembunyi.
+
+T: Apakah ini Doom yang asli?
+J: Ini menjalankan mesin DOOM asli dengan episode-episode dari [url=https://freedoom.github.io]Freedoom[/url], kumpulan level, monster, seni, dan musik gratis yang dibuat oleh proyek Freedoom.
+
+T: Apakah bisa di multiplayer?
+J: Ini game satu pemain, dan berjalan lancar di server multiplayer.
+
+T: Apakah aman ditambahkan atau dihapus di tengah save?
+J: Ya. Jika kau menghapusnya, kau akan kehilangan cartridge dan save-nya.
+
+Silakan bagikan masukan, laporan bug, dan idemu di bagian komentar, aku membaca semuanya.
+
+[i]*Dalam batas konsol yang dibuat untuk 2D. Lihat "Apa yang bisa diharapkan" di atas.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, dirilis di bawah GNU GPL v2. Port dari kode sumber DOOM © 1993-1996 id Software. Level, seni, dan musik dari [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 para kontributor Freedoom, lisensi BSD. Tidak berafiliasi dengan atau didukung oleh id Software, Bethesda, atau ZeniMax. Dibuat dengan [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Membutuhkan: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

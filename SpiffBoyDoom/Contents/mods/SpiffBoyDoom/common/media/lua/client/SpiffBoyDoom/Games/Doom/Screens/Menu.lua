@@ -33,7 +33,7 @@ local PICTURE_TEXT = {
     M_OPTTTL = "MenuOptions", M_ENDGAM = "MenuEndGame", M_MESSG = "MenuMessages",
 }
 local SLIDER = { gap = 4, cellW = 3, cellGap = 1, inset = 1, emptyShade = 2 }
-local TEXT_MENU = { skullW = 11, skullGap = 4, arrowGap = 3, arrowW = 7, arrowH = 4, visible = 3, bottomGap = 4, bandPad = 1, bandTop = 3, bandBottom = 2, lineGap = 3, headingShade = 3, itemShade = 4, otherShade = 3 }
+local TEXT_MENU = { skullW = 11, skullGap = 4, arrowGap = 3, arrowW = 7, arrowH = 4, visible = 3, bottomGap = 4, bandPad = 1, bandTop = 3, bandBottom = 2, lineGap = 5, headingShade = 3, itemShade = 4, otherShade = 3 }
 
 local MENUS = {
     main = {
@@ -532,7 +532,11 @@ function Menu.draw(screen, game)
     local doom = game.doom
     local state = doom.menu
     if state.message then
-        Common.message(screen, state.message)
+        local prompt = gameText("PressKey")
+        if state.messageAction then
+            prompt = gameText("PressYesNo")
+        end
+        Common.message(screen, state.message, prompt)
         return
     end
     if not state.active then

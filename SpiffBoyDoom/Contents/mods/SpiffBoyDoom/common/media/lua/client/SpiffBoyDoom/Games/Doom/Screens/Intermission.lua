@@ -188,9 +188,9 @@ function Intermission.ticker(doom)
     end
 end
 
---- Returns the name of a level of the episode as the automap titles it, in capitals, such as E1M1: HANGAR.
+--- Returns the name of a level of the episode as the automap titles it, such as E1M1: Outer Prison.
 local function levelName(episode, map)
-    return string.upper(SpiffBoyDoom.Doom.Strings["HUSTR_E" .. episode .. "M" .. (map + 1)])
+    return SpiffBoyDoom.Doom.Strings["HUSTR_E" .. episode .. "M" .. (map + 1)]
 end
 
 --- Returns a time in seconds written as minutes and seconds, or the word of the sucks picture past 61 minutes, as WI_drawTime writes it.

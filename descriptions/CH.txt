@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+這個問題被問過無數次……
+[h1]它能跑 Doom 嗎？[/h1]
+[h2]能。真的能*。[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]首先，這是一次程式實驗。[/b]
+SpiffBoy 是為 2D 遊戲設計的，並不是為 3D 圖形而生。這張卡帶最初只是一個個人挑戰：把 DOOM 引擎搬上這台掌機，看看它到底能走多遠。這不是重製版：這是原版引擎，一行一行移植過來，在掌機的規則之內繪製它的世界。
+對於製作 SpiffBoy 遊戲的人來說，它證明了這台掌機的潛力比看起來更大。如果你有一個看似超出它能力的點子，可以用 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] 去試試。
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Freedoom 的全部四個章節，從第一關到最後一關。[/b]
+三十六個關卡，連同其中的怪物、武器、鑰匙和秘密，每一關的音樂都為掌機重新編曲，五個難度等級，自動地圖，還有一個存檔，讓你從上次離開的地方繼續。
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]SpiffBoy 風格的 Doom。並不是完美的移植。[/b]
+SpiffBoy 有四種色階、一塊小螢幕，每一幀能繪製的內容也有上限。Doom 必須在這些限制之內運作，你也會注意到這一點：
+[list]
+[*]紋理必須進行簡化。
+[*]在最激烈的場景中，必須取捨要顯示什麼以及如何顯示。
+[*]原版遊戲的音樂和音效都為音效晶片重新編寫過。我還創作了幾首原創曲目。
+[/list]
+關卡、怪物和節奏一樣不少：玩起來就是 Doom，只是有著自己的樣子。
+
+不妨試一試，也告訴我它在你那裡執行得怎麼樣。
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+問：玩它需要什麼？
+答：一台 SpiffBoy。Doom - SpiffBoy Edition 是它的一張卡帶。
+
+問：在哪裡能找到這張卡帶？
+答：就在外面，在 SpiffBoy 卡帶喜歡藏身的地方。
+
+問：這是原版 Doom 嗎？
+答：它執行原版 DOOM 引擎，搭配 [url=https://freedoom.github.io]Freedoom[/url] 的章節。Freedoom 是由 Freedoom 計畫製作的一套免費關卡、怪物、美術和音樂。
+
+問：多人模式下能用嗎？
+答：這是一款單人遊戲，在多人伺服器上也能正常遊玩。
+
+問：可以在存檔進行中加入或移除嗎？
+答：可以。如果移除，你將失去這張卡帶及其存檔。
+
+歡迎在留言區分享你的回饋、錯誤回報和想法，每一則我都會看。
+
+[i]*在一台為 2D 打造的掌機的能力範圍之內。請見上方的「What to expect（預期效果）」部分。[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop，以 GNU GPL v2 發布。移植自 DOOM 原始碼 © 1993-1996 id Software。關卡、美術和音樂來自 [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 Freedoom 貢獻者，BSD 授權。與 id Software、Bethesda 或 ZeniMax 無關，亦未獲其認可。使用 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] 製作。
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+需要：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

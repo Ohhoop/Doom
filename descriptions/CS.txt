@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Ta otázka padla MOCKRÁT...
+[h1]Rozjede to Doom?[/h1]
+[h2]Ano. Ano, rozjede*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Především programátorský experiment.[/b]
+SpiffBoy byl navržen pro 2D hry, ne pro 3D grafiku. Tahle cartridge začala jako osobní výzva: přenést engine DOOM na konzoli a zjistit, kam až se dá zajít. Není to remake: je to původní engine, převedený řádek po řádku, který kreslí svůj svět podle pravidel konzole.
+Všem, kdo dělají hry pro SpiffBoy, ukazuje, že konzole zvládne víc, než se zdá. Pokud máte nápad, který vypadá, že je na ni moc velký, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] je tu, abyste ho vyzkoušeli.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Čtyři epizody Freedoomu, od prvního levelu po poslední.[/b]
+Třicet šest levelů s monstry, zbraněmi, klíči a tajnými místy, hudba každého levelu upravená pro konzoli, pět obtížností, automapa a uložení hry, abyste mohli pokračovat tam, kde jste skončili.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom po SpiffBoyovsku. Není to dokonalý port.[/b]
+SpiffBoy má čtyři odstíny, malou obrazovku a limit toho, co dokáže vykreslit v každém snímku. Doom se musí do těchto mezí vejít a všimnete si toho:
+[list]
+[*]Textury bylo potřeba zjednodušit.
+[*]V nejrušnějších scénách bylo nutné vybrat, co zobrazit a jak.
+[*]Hudba a zvuky původní hry byly nově zkomponovány pro zvukový čip. Napsal jsem i několik vlastních skladeb.
+[/list]
+Levely, monstra i rytmus jsou na svém místě: hraje se to jako Doom, jen s vlastním vzhledem.
+
+Vyzkoušejte to a dejte mi vědět, jak vám to běží.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+Otázka: Co potřebuji ke hraní?
+Odpověď: SpiffBoy. Doom - SpiffBoy Edition je pro něj cartridge.
+
+Otázka: Kde cartridge najdu?
+Odpověď: Někde venku, kdekoli se cartridge pro SpiffBoy rády schovávají.
+
+Otázka: Je to původní Doom?
+Odpověď: Běží na původním enginu DOOM s epizodami [url=https://freedoom.github.io]Freedoom[/url], volnou sadou levelů, monster, grafiky a hudby od projektu Freedoom.
+
+Otázka: Funguje to v multiplayeru?
+Odpověď: Je to hra pro jednoho hráče a na multiplayerových serverech běží bez problémů.
+
+Otázka: Dá se bezpečně přidat nebo odebrat v rozehrané hře?
+Odpověď: Ano. Pokud mod odeberete, přijdete o cartridge i její uloženou hru.
+
+Klidně se podělte o zpětnou vazbu, hlášení chyb a nápady v komentářích, čtu všechno.
+
+[i]*V mezích konzole stvořené pro 2D. Viz „Co čekat“ výše.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, vydáno pod licencí GNU GPL v2. Port zdrojového kódu DOOM © 1993-1996 id Software. Levely, grafika a hudba z [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 přispěvatelé Freedoom, licence BSD. Není spojeno s id Software, Bethesda ani ZeniMax ani jimi schváleno. Vytvořeno pomocí [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Vyžaduje: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

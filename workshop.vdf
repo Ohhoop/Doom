@@ -5,6 +5,6 @@
 	"title"		"Doom - A SpiffBoy Experiment"
 	"visibility"		"0"
 	"contentfolder"		"SpiffBoyDoom/Contents"
-	"previewfile"		"../Development/SpiffBoyDoom-DEV/preview.png"
+	"previewfile"		"../Development/art/presentation/thumbnail.gif"
 	"changenote"		"0.1.0: first release"
 }

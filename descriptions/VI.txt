@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Câu hỏi này đã được hỏi RẤT NHIỀU lần...
+[h1]Nó có chạy được Doom không?[/h1]
+[h2]Có. Chạy được thật*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Trước hết, đây là một thử nghiệm lập trình.[/b]
+SpiffBoy được thiết kế cho game 2D, không phải cho đồ họa 3D. Băng game này bắt đầu từ một thử thách cá nhân: đưa engine DOOM lên chiếc máy và xem nó có thể đi xa đến đâu. Đây không phải bản làm lại: đây là engine gốc, được chuyển sang từng dòng một, vẽ thế giới của nó trong khuôn khổ các quy tắc của máy.
+Với những ai làm game cho SpiffBoy, nó cho thấy chiếc máy có thể đi xa hơn vẻ ngoài. Nếu bạn có một ý tưởng tưởng chừng quá lớn với nó, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] luôn sẵn sàng để bạn thử.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Bốn tập của Freedoom, từ màn đầu tiên đến màn cuối cùng.[/b]
+Ba mươi sáu màn chơi với đầy đủ quái vật, vũ khí, chìa khóa và bí mật, nhạc của từng màn được phối lại cho máy, năm mức độ khó, bản đồ tự động và chức năng lưu để chơi tiếp từ chỗ bạn dừng lại.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, theo phong cách SpiffBoy. Không phải một bản port hoàn hảo.[/b]
+SpiffBoy có bốn sắc độ, một màn hình nhỏ và một giới hạn về những gì nó có thể vẽ trong mỗi khung hình. Doom phải sống trong những giới hạn đó, và bạn sẽ nhận ra điều này:
+[list]
+[*]Các texture phải được đơn giản hóa.
+[*]Ở những cảnh đông đúc nhất, phải đưa ra lựa chọn về việc hiển thị gì và như thế nào.
+[*]Nhạc và âm thanh của game gốc được soạn lại để chạy trên chip âm thanh. Tôi cũng viết thêm vài bản nhạc gốc.
+[/list]
+Các màn chơi, quái vật và nhịp độ đều có đủ: chơi đúng chất Doom, với một diện mạo riêng.
+
+Hãy thử xem, và cho tôi biết nó chạy trên máy bạn thế nào.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+H: Tôi cần gì để chơi?
+Đ: Một chiếc SpiffBoy. Doom - SpiffBoy Edition là một băng game dành cho nó.
+
+H: Tôi tìm băng game ở đâu?
+Đ: Ngoài kia, ở bất cứ nơi nào băng game SpiffBoy thích ẩn nấp.
+
+H: Đây có phải Doom gốc không?
+Đ: Nó chạy engine DOOM gốc với các tập của [url=https://freedoom.github.io]Freedoom[/url], một bộ màn chơi, quái vật, hình ảnh và âm nhạc miễn phí do dự án Freedoom thực hiện.
+
+H: Nó có chạy được trong chế độ nhiều người chơi không?
+Đ: Đây là game một người chơi, và chạy tốt trên các máy chủ nhiều người chơi.
+
+H: Thêm hoặc gỡ giữa chừng một bản lưu có an toàn không?
+Đ: Có. Nếu bạn gỡ nó, bạn sẽ mất băng game và bản lưu của nó.
+
+Cứ thoải mái chia sẻ ý kiến, báo lỗi và ý tưởng trong phần bình luận, tôi đọc tất cả.
+
+[i]*Trong giới hạn của một chiếc máy được làm cho 2D. Xem "Những gì nên mong đợi" ở trên.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, phát hành theo GNU GPL v2. Bản chuyển mã nguồn DOOM © 1993-1996 id Software. Màn chơi, hình ảnh và âm nhạc từ [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 những người đóng góp cho Freedoom, giấy phép BSD. Không liên kết với hay được chứng thực bởi id Software, Bethesda hoặc ZeniMax. Được làm bằng [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Yêu cầu: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

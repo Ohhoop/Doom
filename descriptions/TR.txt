@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Bu soru DEFALARCA soruldu...
+[h1]Doom çalıştırır mı?[/h1]
+[h2]Evet. Evet, çalıştırır*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Her şeyden önce bir programlama deneyi.[/b]
+SpiffBoy 3D grafikler için değil, 2D oyunlar için tasarlandı. Bu kartuş kişisel bir meydan okuma olarak başladı: DOOM motorunu konsola taşımak ve nereye kadar gidebileceğini görmek. Bu bir yeniden yapım değil: satır satır aktarılmış orijinal motor, dünyasını konsolun kuralları içinde çiziyor.
+SpiffBoy oyunu yapan herkese konsolun göründüğünden daha ileri gidebileceğini gösteriyor. Ona fazla büyük gibi görünen bir fikrin varsa, denemek için [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] seni bekliyor.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Freedoom'un dört bölümü, ilk seviyeden sonuncusuna kadar.[/b]
+Canavarları, silahları, anahtarları ve sırlarıyla otuz altı seviye, her seviyenin müziği konsol için yeniden düzenlenmiş, beş zorluk seviyesi, otomatik harita ve kaldığın yerden devam etmek için kayıt.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]SpiffBoy usulü Doom. Kusursuz bir port değil.[/b]
+SpiffBoy'un dört tonu, küçük bir ekranı ve her karede çizebileceklerine bir sınırı var. Doom bu sınırlar içinde yaşamak zorunda ve bunu fark edeceksin:
+[list]
+[*]Dokuların sadeleştirilmesi gerekti.
+[*]En kalabalık sahnelerde neyin nasıl gösterileceğine dair seçimler yapmak gerekti.
+[*]Orijinal oyunun müzikleri ve sesleri ses çipiyle çalışacak şekilde yeniden bestelendi. Birkaç özgün parça da yazdım.
+[/list]
+Seviyeler, canavarlar ve ritim olduğu gibi yerinde: Doom gibi oynanıyor, sadece kendine has bir görünümle.
+
+Bir dene ve sende nasıl çalıştığını bana anlat.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+S: Oynamak için neye ihtiyacım var?
+C: Bir SpiffBoy'a. Doom - SpiffBoy Edition onun için bir kartuş.
+
+S: Kartuşu nerede bulurum?
+C: Dışarıda bir yerlerde, SpiffBoy kartuşlarının saklanmayı sevdiği her yerde.
+
+S: Bu orijinal Doom mu?
+C: Orijinal DOOM motorunu [url=https://freedoom.github.io]Freedoom[/url] bölümleriyle çalıştırıyor. Freedoom, Freedoom projesinin hazırladığı ücretsiz bir seviye, canavar, görsel ve müzik setidir.
+
+S: Çok oyunculu modda çalışıyor mu?
+C: Tek oyunculu bir oyun ve çok oyunculu sunucularda sorunsuz oynanıyor.
+
+S: Kayıt ortasında eklemek veya kaldırmak güvenli mi?
+C: Evet. Kaldırırsan kartuşu ve kaydını kaybedersin.
+
+Görüşlerini, hata bildirimlerini ve fikirlerini yorumlarda paylaşmaktan çekinme, hepsini okuyorum.
+
+[i]*2D için yapılmış bir konsolun sınırları içinde. Yukarıdaki "Neler beklemeli" bölümüne bak.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, GNU GPL v2 altında yayımlanmıştır. DOOM kaynak kodunun uyarlaması © 1993-1996 id Software. Seviyeler, görseller ve müzik [url=https://freedoom.github.io]Freedoom[/url] projesinden © 2001-2024 Freedoom katkıcıları, BSD lisansı. id Software, Bethesda veya ZeniMax ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] ile yapılmıştır.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Gerektirir: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

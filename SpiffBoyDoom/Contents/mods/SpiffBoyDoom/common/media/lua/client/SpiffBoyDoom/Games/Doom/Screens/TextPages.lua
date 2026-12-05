@@ -20,11 +20,15 @@ local CREDIT_LINES = {
 }
 local PAGES = {}
 
---- Draws the controls of the cartridge, the buttons on the left and what they do on the right, one row each.
+--- Draws the controls of the cartridge, the buttons on the left and what they do on the right, one row each, the rows closer together when the lines of the language are too tall for all of them to fit the screen.
 function PAGES.help(screen)
     screen:clear(Common.ink(1))
-    local step = screen:lineHeight()
-    local top = floor((Common.SCREEN_H - #HELP_ROWS * step) / 2)
+    local line = screen:lineHeight()
+    local step = line
+    if step * #HELP_ROWS > Common.SCREEN_H then
+        step = floor((Common.SCREEN_H - line) / (#HELP_ROWS - 1))
+    end
+    local top = floor((Common.SCREEN_H - (#HELP_ROWS - 1) * step - line) / 2)
     for i = 1, #HELP_ROWS do
         local y = top + (i - 1) * step
         screen:text(gameText(HELP_ROWS[i][1]), MARGIN, y, Common.ink(4))

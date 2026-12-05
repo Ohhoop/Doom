@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Spørsmålet har blitt stilt MANGE ganger...
+[h1]Kan den kjøre Doom?[/h1]
+[h2]Ja. Ja, det kan den*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Først og fremst et programmeringseksperiment.[/b]
+SpiffBoy ble laget for 2D-spill, ikke for 3D-grafikk. Denne kassetten begynte som en personlig utfordring: å få DOOM-motoren over på konsollen og finne ut hvor langt den kunne gå. Det er ikke en nyversjon: det er den originale motoren, overført linje for linje, som tegner verdenen sin innenfor konsollens regler.
+For alle som lager SpiffBoy-spill, viser den at konsollen kan mer enn det ser ut til. Har du en idé som virker for stor for den, er [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] der for å prøve den ut.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]De fire episodene av Freedoom, fra første til siste brett.[/b]
+Trettiseks brett med sine monstre, våpen, nøkler og hemmeligheter, musikken fra hvert brett arrangert for konsollen, fem vanskelighetsgrader, automappen og en lagring så du kan fortsette der du slapp.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, på SpiffBoy-vis. Ikke en perfekt port.[/b]
+SpiffBoy har fire nyanser, en liten skjerm og en grense for hva den kan tegne i hvert bilde. Doom må leve innenfor de grensene, og det kommer du til å merke:
+[list]
+[*]Teksturene måtte forenkles.
+[*]I de travleste scenene måtte det tas valg om hva som skulle vises, og hvordan.
+[*]Musikken og lydene fra originalspillet ble komponert om for å fungere med lydbrikken. Jeg har også skrevet noen originale låter.
+[/list]
+Brettene, monstrene og rytmen er der alle sammen: det spilles som Doom, med et helt eget utseende.
+
+Prøv det, og fortell meg hvordan det kjører hos deg.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+Sp: Hva trenger jeg for å spille?
+Sv: En SpiffBoy. Doom - SpiffBoy Edition er en kassett til den.
+
+Sp: Hvor finner jeg kassetten?
+Sv: Der ute et sted, der SpiffBoy-kassetter liker å gjemme seg.
+
+Sp: Er dette det originale Doom?
+Sv: Det kjører den originale DOOM-motoren med episodene fra [url=https://freedoom.github.io]Freedoom[/url], et fritt sett med brett, monstre, grafikk og musikk laget av Freedoom-prosjektet.
+
+Sp: Fungerer det i flerspiller?
+Sv: Det er et spill for én spiller, og det fungerer fint på flerspillerservere.
+
+Sp: Er det trygt å legge til eller fjerne midt i en lagring?
+Sv: Ja. Hvis du fjerner det, mister du kassetten og lagringen dens.
+
+Del gjerne tilbakemeldinger, feilrapporter og ideer i kommentarfeltet, jeg leser alt.
+
+[i]*Innenfor grensene til en konsoll bygget for 2D. Se "What to expect" ovenfor.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, utgitt under GNU GPL v2. Port av DOOM-kildekoden © 1993-1996 id Software. Brett, grafikk og musikk fra [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 Freedoom-bidragsyterne, BSD-lisens. Ikke tilknyttet eller godkjent av id Software, Bethesda eller ZeniMax. Laget med [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Krever: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

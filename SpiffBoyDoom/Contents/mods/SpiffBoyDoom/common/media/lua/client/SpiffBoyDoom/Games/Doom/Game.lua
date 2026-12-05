@@ -59,6 +59,7 @@ function SpiffBoyDoomGame:init()
     doom.options = Flow.readOptions(self.save)
     doom.showMessages = doom.options.messages
     doom.menu = Screens.Menu.newState()
+    SpiffBoyDoom.Doom.Strings.localize(SpiffBoyDoomGame.gameText)
     self.doom = doom
     Render.setArt(self.context.art)
     self:applyMusicVolume()
@@ -161,11 +162,11 @@ function SpiffBoyDoomGame:tick(inputs, tick)
     P.unbind()
 end
 
---- Keeps in the state of the game the level of detail the last frame of the view chose, with its waiting time before a finer level is tried again and how often such tries failed, so a restored game draws its next frames as the running one does.
+--- Keeps in the state of the game the level of detail the last frame of the view chose for the level being played, with its waiting time before a finer level is tried again and how often such tries failed, so a restored game draws its next frames as the running one does.
 function SpiffBoyDoomGame:keepViewChoice()
     local choice = Render.viewChoice
     local doom = self.doom
-    if choice.gametic and choice.gametic == doom.gametic then
+    if choice.gametic and choice.gametic == doom.gametic and choice.map == doom.level then
         doom.viewLevel = choice.level
         doom.viewHold = choice.hold
         doom.viewFails = choice.fails

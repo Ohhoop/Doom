@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+Sitä on kysytty MONTA kertaa...
+[h1]Pyöriikö sillä Doom?[/h1]
+[h2]Kyllä. Kyllä pyörii*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]Ennen kaikkea ohjelmointikokeilu.[/b]
+SpiffBoy suunniteltiin 2D-peleille, ei 3D-grafiikalle. Tämä pelikasetti sai alkunsa henkilökohtaisesta haasteesta: tuoda DOOM-pelimoottori konsolille ja selvittää, kuinka pitkälle se yltää. Se ei ole uusintaversio: se on alkuperäinen pelimoottori, siirretty rivi riviltä, ja se piirtää maailmansa konsolin sääntöjen rajoissa.
+Kaikille SpiffBoy-pelien tekijöille se näyttää, että konsoli pystyy enempään kuin miltä näyttää. Jos sinulla on idea, joka tuntuu liian suurelta sille, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] on olemassa sen kokeilemiseen.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Freedoomin neljä jaksoa, ensimmäisestä kentästä viimeiseen.[/b]
+Kolmekymmentäkuusi kenttää hirviöineen, aseineen, avaimineen ja salaisuuksineen, jokaisen kentän musiikki sovitettuna konsolille, viisi vaikeustasoa, automaattikartta ja tallennus, jotta voit jatkaa siitä, mihin jäit.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, SpiffBoyn tapaan. Ei täydellinen porttaus.[/b]
+SpiffBoyssa on neljä sävyä, pieni näyttö ja raja sille, mitä se voi piirtää kuhunkin ruutuun. Doom joutuu elämään näiden rajojen sisällä, ja huomaat sen:
+[list]
+[*]Tekstuureja piti yksinkertaistaa.
+[*]Kiireisimmissä kohtauksissa piti valita, mitä näytetään ja miten.
+[*]Alkuperäisen pelin musiikki ja äänet sävellettiin uudelleen äänipiirille sopiviksi. Kirjoitin myös muutaman oman kappaleen.
+[/list]
+Kentät, hirviöt ja rytmi ovat kaikki tallella: se pelaa kuin Doom, omalla näköisellään tavalla.
+
+Kokeile sitä ja kerro, miten se pyörii sinulla.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+K: Mitä tarvitsen pelaamiseen?
+V: SpiffBoyn. Doom - SpiffBoy Edition on pelikasetti sille.
+
+K: Mistä löydän pelikasetin?
+V: Jostain tuolta, missä SpiffBoy-pelikasetit tykkäävät piileskellä.
+
+K: Onko tämä alkuperäinen Doom?
+V: Se pyörittää alkuperäistä DOOM-pelimoottoria [url=https://freedoom.github.io]Freedoomin[/url] jaksoilla. Freedoom on Freedoom-projektin tekemä vapaa kokoelma kenttiä, hirviöitä, grafiikkaa ja musiikkia.
+
+K: Toimiiko se moninpelissä?
+V: Se on yksinpeli, ja se toimii hyvin moninpelipalvelimilla.
+
+K: Voiko sen turvallisesti lisätä tai poistaa kesken tallennuksen?
+V: Kyllä. Jos poistat sen, menetät pelikasetin ja sen tallennuksen.
+
+Jaa vapaasti palautteesi, bugiraporttisi ja ideasi kommenteissa, luen kaiken.
+
+[i]*2D:tä varten rakennetun konsolin rajoissa. Katso "What to expect" yllä.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, julkaistu GNU GPL v2 -lisenssillä. DOOM-lähdekoodin porttaus © 1993-1996 id Software. Kentät, grafiikka ja musiikki: [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 Freedoomin tekijät, BSD-lisenssi. Ei yhteydessä id Softwareen, Bethesdaan tai ZeniMaxiin eikä niiden hyväksymä. Tehty [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url]:lla.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Vaatii: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

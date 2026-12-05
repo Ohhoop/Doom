@@ -1,0 +1,58 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+수없이 받아 온 질문...
+[h1]Doom 돌아가나요?[/h1]
+[h2]네. 정말 돌아갑니다*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]무엇보다 먼저, 프로그래밍 실험입니다.[/b]
+SpiffBoy는 3D 그래픽이 아니라 2D 게임을 위해 설계되었습니다. 이 카트리지는 개인적인 도전에서 시작했습니다. DOOM 엔진을 이 콘솔로 옮겨서 어디까지 갈 수 있는지 알아보는 것이었죠. 리메이크가 아닙니다. 원작 엔진을 한 줄 한 줄 옮겨 와, 콘솔의 규칙 안에서 그 세계를 그려 냅니다.
+SpiffBoy 게임을 만드는 분들에게는 이 콘솔이 보기보다 더 멀리 갈 수 있다는 것을 보여 줍니다. 이 콘솔에는 너무 커 보이는 아이디어가 있다면, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url]로 직접 시도해 보세요.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]Freedoom의 에피소드 네 개 전부, 첫 레벨부터 마지막 레벨까지.[/b]
+몬스터, 무기, 열쇠, 비밀이 모두 담긴 서른여섯 개의 레벨, 콘솔에 맞게 편곡한 모든 레벨의 음악, 다섯 단계의 난이도, 자동 지도, 그리고 멈춘 곳에서 다시 이어 할 수 있는 저장 기능.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]SpiffBoy 방식의 Doom. 완벽한 이식은 아닙니다.[/b]
+SpiffBoy는 4단계 명암과 작은 화면을 갖추고 있고, 한 프레임에 그릴 수 있는 양에도 한계가 있습니다. Doom은 그 한계 안에서 돌아가야 하며, 플레이해 보시면 알아차리실 겁니다:
+[list]
+[*]텍스처는 단순화해야 했습니다.
+[*]가장 복잡한 장면에서는 무엇을 어떻게 보여 줄지 선택해야 했습니다.
+[*]원작의 음악과 효과음은 사운드 칩에 맞게 새로 만들었습니다. 오리지널 곡도 몇 곡 직접 썼습니다.
+[/list]
+레벨도, 몬스터도, 리듬도 모두 그대로입니다. 플레이는 Doom 그대로, 모습은 이 콘솔만의 것입니다.
+
+한번 플레이해 보시고, 어떻게 돌아가는지 알려 주세요.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+Q: 플레이하려면 무엇이 필요한가요?
+A: SpiffBoy가 필요합니다. Doom - SpiffBoy Edition은 SpiffBoy용 카트리지입니다.
+
+Q: 카트리지는 어디서 찾나요?
+A: 바깥 어딘가, SpiffBoy 카트리지가 숨어 있기 좋아하는 곳에서요.
+
+Q: 원작 Doom인가요?
+A: 원작 DOOM 엔진으로 [url=https://freedoom.github.io]Freedoom[/url]의 에피소드를 실행합니다. Freedoom은 Freedoom 프로젝트가 만든 무료 레벨, 몬스터, 아트, 음악 세트입니다.
+
+Q: 멀티플레이에서도 작동하나요?
+A: 1인용 게임이며, 멀티플레이 서버에서도 문제없이 플레이할 수 있습니다.
+
+Q: 진행 중인 세이브에 추가하거나 제거해도 안전한가요?
+A: 네. 제거하면 카트리지와 그 저장 데이터를 잃게 됩니다.
+
+의견, 버그 제보, 아이디어는 댓글로 편하게 남겨 주세요. 모두 읽고 있습니다.
+
+[i]*2D용으로 만들어진 콘솔의 한계 안에서요. 위의 “What to expect(기대할 점)” 부분을 참고하세요.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, GNU GPL v2로 배포. DOOM 소스 코드 이식 © 1993-1996 id Software. 레벨, 아트, 음악은 [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 Freedoom 기여자, BSD 라이선스. id Software, Bethesda, ZeniMax와 제휴하거나 그들의 보증을 받지 않았습니다. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url]로 제작.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+필요: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

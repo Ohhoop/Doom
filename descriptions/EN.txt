@@ -18,8 +18,14 @@ Thirty-six levels with their monsters, weapons, keys and secrets, the music of e
 [img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
 
 [img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
-[b]Doom, the SpiffBoy way.[/b]
-To fit on a console made for 2D, the picture is drawn in its own simplified style, and in the busiest scenes it gives up a little detail to keep the action moving. The levels, the monsters and the rhythm are all there: it plays like Doom, with a look of its own.
+[b]Doom, the SpiffBoy way. Not a perfect port.[/b]
+The SpiffBoy has four shades, a small screen and a limit on what it can draw in each frame. Doom has to live within those limits, and you will notice it:
+[list]
+[*]Textures needed to be simplified.
+[*]In the busiest scenes, choices needed to be made on what to display and how.
+[*]Music and sounds of the original game were recomposed to work with the sound chip. I wrote a few original pieces as well.
+[/list]
+The levels, the monsters and the rhythm are all there: it plays like Doom, with a look of its own.
 
 Give it a try, and let me know how it runs for you.
 

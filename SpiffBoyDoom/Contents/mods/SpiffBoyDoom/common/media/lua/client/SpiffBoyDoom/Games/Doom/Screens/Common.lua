@@ -54,19 +54,31 @@ function Common.page(screen, name)
     Pictures.draw(screen, Pictures.single(name), 0, 0, 0)
 end
 
---- Returns a DOOM text in capitals with the key prompts of the PC replaced by the buttons of the console.
-function Common.doomText(text)
-    local Strings = SpiffBoyDoom.Doom.Strings
-    local result = text
-    local yesNo = string.find(result, Strings.PRESSYN, 1, true)
-    if yesNo then
-        result = string.sub(result, 1, yesNo - 1) .. gameText("PressYesNo") .. string.sub(result, yesNo + string.len(Strings.PRESSYN))
+--- Returns the number of characters of a text in UTF-8.
+function Common.length(text)
+    local count = 0
+    for i = 1, string.len(text) do
+        local b = string.byte(text, i)
+        if b < 128 or b > 191 then
+            count = count + 1
+        end
     end
-    local key = string.find(result, Strings.PRESSKEY, 1, true)
-    if key then
-        result = string.sub(result, 1, key - 1) .. gameText("PressKey") .. string.sub(result, key + string.len(Strings.PRESSKEY))
+    return count
+end
+
+--- Returns the first characters of a text in UTF-8, never cutting a character in two.
+function Common.prefix(text, count)
+    local seen = 0
+    for i = 1, string.len(text) do
+        local b = string.byte(text, i)
+        if b < 128 or b > 191 then
+            if seen == count then
+                return string.sub(text, 1, i - 1)
+            end
+            seen = seen + 1
+        end
     end
-    return string.upper(result)
+    return text
 end
 
 --- Splits a text on its line breaks and wraps every line to the given width, keeping empty lines.
@@ -100,9 +112,9 @@ function Common.wrapLines(screen, text, width)
     return lines
 end
 
---- Draws a centred message box holding a DOOM text, as the menu of DOOM prints its messages.
-function Common.message(screen, text)
-    local lines = Common.wrapLines(screen, Common.doomText(text), Common.SCREEN_W - 12)
+--- Draws a centred message box holding a DOOM text followed by the prompt of the buttons that answer it, as the menu of DOOM prints its messages.
+function Common.message(screen, text, prompt)
+    local lines = Common.wrapLines(screen, text .. "\n\n" .. prompt, Common.SCREEN_W - 12)
     local step = screen:lineHeight()
     local height = #lines * step + 6
     local top = floor((Common.SCREEN_H - height) / 2)
