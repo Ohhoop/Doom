@@ -1,0 +1,52 @@
+[img]https://ohhoop.github.io/Doom/i/title.png[/img]
+
+The question was asked MANY times...
+[h1]Can it run Doom?[/h1]
+[h2]Yes. Yes it can*.[/h2]
+
+[img]https://ohhoop.github.io/Doom/i/header-the-experiment.png[/img]
+[b]A programming experiment, first and foremost.[/b]
+The SpiffBoy was designed for 2D games, not for 3D graphics. This cartridge started as a personal challenge: bring the DOOM engine to the console and find out how far it could go. It is not a remake: it is the original engine, carried over line by line, drawing its world within the rules of the console.
+For anyone making SpiffBoy games, it shows the console can go further than it seems. If you have an idea that seems too big for it, the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] is there to try it.
+
+[img]https://ohhoop.github.io/Doom/i/shot-the-experiment.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-whats-inside.png[/img]
+[b]The four episodes of Freedoom, from the first level to the last.[/b]
+Thirty-six levels with their monsters, weapons, keys and secrets, the music of every level arranged for the console, five skill levels, the automap and a save to pick up where you left off.
+
+[img]https://ohhoop.github.io/Doom/i/shot-whats-inside.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-what-to-expect.png[/img]
+[b]Doom, the SpiffBoy way.[/b]
+To fit on a console made for 2D, the picture is drawn in its own simplified style, and in the busiest scenes it gives up a little detail to keep the action moving. The levels, the monsters and the rhythm are all there: it plays like Doom, with a look of its own.
+
+Give it a try, and let me know how it runs for you.
+
+[img]https://ohhoop.github.io/Doom/i/shot-what-to-expect.png[/img]
+
+[img]https://ohhoop.github.io/Doom/i/header-faq.png[/img]
+Q: What do I need to play?
+A: A SpiffBoy. Doom - SpiffBoy Edition is a cartridge for it.
+
+Q: Where do I find the cartridge?
+A: Out there, wherever SpiffBoy cartridges like to hide.
+
+Q: Is this the original Doom?
+A: It runs the original DOOM engine with the episodes of [url=https://freedoom.github.io]Freedoom[/url], a free set of levels, monsters, art and music made by the Freedoom project.
+
+Q: Does it work in multiplayer?
+A: It is a one player game, and it plays fine on multiplayer servers.
+
+Q: Is it safe to add or remove mid-save?
+A: Yes. If you remove it, you will lose the cartridge and its save.
+
+Feel free to share your feedback, bug reports and ideas in the comment section, I read everything.
+
+[i]*Within the limits of a console built for 2D. See "What to expect" above.[/i]
+
+Doom - SpiffBoy Edition © 2026 Ohhoop, released under the GNU GPL v2. Port of the DOOM source code © 1993-1996 id Software. Levels, art and music from [url=https://freedoom.github.io]Freedoom[/url] © 2001-2024 the Freedoom contributors, BSD licence. Not affiliated with or endorsed by id Software, Bethesda or ZeniMax. Made with the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Requires: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: SpiffBoyDoom

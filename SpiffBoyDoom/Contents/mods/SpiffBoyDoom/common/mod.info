@@ -1,0 +1,8 @@
+id=SpiffBoyDoom
+name=Doom - SpiffBoy Edition
+description=A SpiffBoy cartridge.
+modversion=0.1.0
+require=\SpiffBoy
+poster=poster.png
+icon=poster.png
+versionMin=42.0

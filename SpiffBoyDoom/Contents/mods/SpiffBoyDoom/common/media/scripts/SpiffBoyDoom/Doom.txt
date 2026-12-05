@@ -1,0 +1,20 @@
+module SpiffBoyDoom
+{
+    item Cartridge_Doom
+    {
+        DisplayCategory = Entertainment,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = SpiffBoyDoom_Cartridge_Doom,
+        MetalValue = 1.0,
+        Tags = base:hasmetal;spiffboy:cartridge,
+        WorldStaticModel = SpiffBoyDoom.Cartridge_Doom,
+    }
+
+    model Cartridge_Doom
+    {
+        mesh = SpiffBoy/Cartridge,
+        texture = SpiffBoyDoom/SpiffBoyDoomCartridge_Doom,
+        scale = 0.3,
+    }
+}

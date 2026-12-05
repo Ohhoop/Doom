@@ -1,0 +1,5 @@
+version=1
+title=Doom - A SpiffBoy Experiment
+description=A SpiffBoy cartridge: the Freedoom episodes, on the SpiffBoy screen.
+tags=Build 42;Items;Multiplayer;Silly/Fun
+visibility=public
