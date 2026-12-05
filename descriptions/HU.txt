@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]Ezt a kérdést SOKSZOR feltették már...[/h3]
+[b]Ezt a kérdést SOKSZOR feltették már...[/b]
 [h1]Elfut rajta a Doom?[/h1]
 [h2]Igen. Igen, elfut*.[/h2]
 

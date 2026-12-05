@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]何度も、何度も聞かれた質問……[/h3]
+[b]何度も、何度も聞かれた質問……[/b]
 [h1]Doom は動くのか？[/h1]
 [h2]動く。そう、動くんです*。[/h2]
 

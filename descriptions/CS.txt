@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]Ta otázka padla MOCKRÁT...[/h3]
+[b]Ta otázka padla MOCKRÁT...[/b]
 [h1]Rozjede to Doom?[/h1]
 [h2]Ano. Ano, rozjede*.[/h2]
 

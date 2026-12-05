@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]這個問題被問過無數次……[/h3]
+[b]這個問題被問過無數次……[/b]
 [h1]它能跑 Doom 嗎？[/h1]
 [h2]能。真的能*。[/h2]
 

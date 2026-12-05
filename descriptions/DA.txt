@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]Spørgsmålet er blevet stillet MANGE gange...[/h3]
+[b]Spørgsmålet er blevet stillet MANGE gange...[/b]
 [h1]Kan den køre Doom?[/h1]
 [h2]Ja. Ja, det kan den*.[/h2]
 

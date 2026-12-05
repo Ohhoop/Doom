@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]La pregunta se ha hecho MUCHAS veces...[/h3]
+[b]La pregunta se ha hecho MUCHAS veces...[/b]
 [h1]¿Puede ejecutar Doom?[/h1]
 [h2]Sí. Sí que puede*.[/h2]
 

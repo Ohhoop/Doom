@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]The question was asked MANY times...[/h3]
+[b]The question was asked MANY times...[/b]
 [h1]Can it run Doom?[/h1]
 [h2]Yes. Yes it can*.[/h2]
 

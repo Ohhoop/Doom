@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]Sitä on kysytty MONTA kertaa...[/h3]
+[b]Sitä on kysytty MONTA kertaa...[/b]
 [h1]Pyöriikö sillä Doom?[/h1]
 [h2]Kyllä. Kyllä pyörii*.[/h2]
 

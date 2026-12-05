@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]Die Frage wurde SO OFT gestellt...[/h3]
+[b]Die Frage wurde SO OFT gestellt...[/b]
 [h1]Läuft Doom darauf?[/h1]
 [h2]Ja. Ja, tut es*.[/h2]
 

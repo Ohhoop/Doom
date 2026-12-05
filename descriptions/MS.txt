@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]Soalan ini telah ditanya BANYAK kali...[/h3]
+[b]Soalan ini telah ditanya BANYAK kali...[/b]
 [h1]Bolehkah ia menjalankan Doom?[/h1]
 [h2]Boleh. Ya, boleh*.[/h2]
 

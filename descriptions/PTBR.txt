@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]A pergunta foi feita MUITAS vezes...[/h3]
+[b]A pergunta foi feita MUITAS vezes...[/b]
 [h1]Roda Doom?[/h1]
 [h2]Sim. Roda sim*.[/h2]
 

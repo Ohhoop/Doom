@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]Bu soru DEFALARCA soruldu...[/h3]
+[b]Bu soru DEFALARCA soruldu...[/b]
 [h1]Doom çalıştırır mı?[/h1]
 [h2]Evet. Evet, çalıştırır*.[/h2]
 

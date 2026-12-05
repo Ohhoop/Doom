@@ -1,6 +1,6 @@
 [img]https://ohhoop.github.io/Doom/i/title.png[/img]
 
-[h3]수없이 받아 온 질문...[/h3]
+[b]수없이 받아 온 질문...[/b]
 [h1]Doom 돌아가나요?[/h1]
 [h2]네. 정말 돌아갑니다*.[/h2]
 
